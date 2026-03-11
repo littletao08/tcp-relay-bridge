@@ -1,0 +1,40 @@
+{
+  "local_servers": [
+    {
+      "name": "指令通道",
+      "port": 57986,
+      "enable_js": false,
+      "js_max_mem": 0,
+      "auth_token": "Xy7z9A2b3C4d5E6fG7h8I9j0KlMnOpQr",
+      "streams": []
+    },
+    {
+      "name": "音视频流通道",
+      "port": 57987,
+      "enable_js": true,
+      "js_max_mem": 134217728,
+      "auth_token": "Xy7z9A2b3C4d5E6fG7h8I9j0KlMnOpQr",
+      "streams": [
+        {
+          "name": "STREAM-VIDEO",
+          "subjects": ["cam.>"],
+          "max_bytes": 100663296
+        },
+        {
+          "name": "STREAM-AUDIO",
+          "subjects": ["audio.>"],
+          "max_bytes": 16777216
+        }
+      ]
+    }
+  ],
+  "remote_pulls": [],
+  "remote_pushs": [],
+  "global_topics": [],
+  "channel_mappings": [
+    {"id": 1, "name": "视频流", "topic_prefix": ["video", "cam"]},
+    {"id": 2, "name": "音频流", "topic_prefix": ["audio", "mic"]},
+    {"id": 3, "name": "命令",   "topic_prefix": ["cmd", "control"]},
+    {"id": 4, "name": "结果",   "topic_prefix": ["result", "response"]}
+  ]
+}

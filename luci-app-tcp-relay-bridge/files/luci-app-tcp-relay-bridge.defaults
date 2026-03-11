@@ -1,0 +1,4 @@
+#!/bin/sh
+# Clear LuCI cache so the new menu entry becomes visible immediately
+rm -rf /tmp/luci-*
+exit 0
